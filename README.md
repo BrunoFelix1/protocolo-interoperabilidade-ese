@@ -20,7 +20,7 @@ Versão 1.0.1, preliminar (dezembro de 2026). As proposições e o livro de cód
 
 ## Como citar
 
-Pinto, B. F. (2026). *Protocolo do estudo de casos múltiplos para avaliação de uma teoria de interoperabilidade: material suplementar* (versão 1.0). Zenodo. https://doi.org/10.5281/zenodo.24890212
+Pinto, B. F. (2026). *Protocolo do estudo de casos múltiplos para avaliação de uma teoria de interoperabilidade: material suplementar* (versão 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.24890910
 
 ## Licença
 
