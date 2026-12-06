@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite-o como abaixo."
+title: "Protocolo do estudo de casos múltiplos para avaliação de uma teoria de interoperabilidade: material suplementar"
+version: "1.0"
+date-released: "2026-12-06"
+license: CC-BY-4.0
+type: dataset
+authors:
+  - family-names: Pinto
+    given-names: Bruno Felix
+    affiliation: "Programa de Pós-Graduação em Engenharia da Computação, Universidade de Pernambuco"
+keywords:
+  - interoperabilidade
+  - estudo de caso
+  - engenharia de software experimental
+  - ciência aberta
