@@ -158,6 +158,7 @@ A primeira fase usa apenas fontes públicas, sem coleta de dados pessoais. Nomes
 | Versão | Data | Mudança |
 |---|---|---|
 | 1.0 | dez./2026 | Versão preliminar, publicada com o artigo da disciplina |
+| 1.0.1 | dez./2026 | Revisão da redação do livro de códigos, sem mudança nos códigos |
 
 ## Referências
 

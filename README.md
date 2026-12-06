@@ -16,11 +16,11 @@ O estudo avalia em que medida a teoria sociotécnica de interoperabilidade de Si
 
 ## Situação
 
-Versão 1.0, preliminar (dezembro de 2026). As proposições e o livro de códigos ainda serão validados com o orientador e testados no caso piloto. Mudanças entram como novas versões, cada uma com seu próprio DOI no Zenodo.
+Versão 1.0.1, preliminar (dezembro de 2026). As proposições e o livro de códigos ainda serão validados com o orientador e testados no caso piloto. Mudanças entram como novas versões, cada uma com seu próprio DOI no Zenodo.
 
 ## Como citar
 
-Pinto, B. F. (2026). *Protocolo do estudo de casos múltiplos para avaliação de uma teoria de interoperabilidade: material suplementar* (versão 1.0). Zenodo. DOI: a ser gerado na publicação.
+Pinto, B. F. (2026). *Protocolo do estudo de casos múltiplos para avaliação de uma teoria de interoperabilidade: material suplementar* (versão 1.0). Zenodo. https://doi.org/10.5281/zenodo.24890212
 
 ## Licença
 

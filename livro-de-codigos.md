@@ -1,6 +1,6 @@
 # Livro de códigos
 
-Versão 1.0, dezembro de 2026.
+Versão 1.0.1, dezembro de 2026.
 
 Este livro de códigos orienta a codificação das evidências descrita na seção 7.1 do protocolo. As descrições a seguir são operacionais, isto é, indicam em que situação cada código é atribuído a um trecho. Elas ainda serão conferidas com as seções correspondentes da tese de Silva (2024) e validadas com o orientador antes do caso piloto. Havendo divergência entre a descrição operacional e a tese, prevalece a definição da tese.
 
